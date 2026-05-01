@@ -15,7 +15,7 @@ ra-tls-proxy = "ra_tls_proxy.__main__:main"
 ra-tls-resolve-host = "ra_tls_proxy.resolve:main"
 
 [build-system]
-requires = ["setuptools>=68.0"]
+requires = ["setuptools>=82.0.1"]
 build-backend = "setuptools.build_meta"
 
 [tool.setuptools]
